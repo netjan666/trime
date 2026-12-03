@@ -119,17 +119,17 @@ preset_keyboards:
     lock: true
     ascii_keyboard: baidu_qwerty
     keys:
-      - {click: 't9strip0', width: 16, key_text_size: 16}
+      - {click: 't9strip0', width: 16, key_text_size: 15, key_back_color: '#00000000', key_border: 0}
       - {click: '''', label: '分词', width: 24}
       - {click: '2', label: '2', width: 24}
       - {click: '3', label: '3', width: 24}
       - {click: 'BackSpace', width: 12}
-      - {click: 't9strip1', width: 16, key_text_size: 16}
+      - {click: 't9strip1', width: 16, key_text_size: 15, key_back_color: '#00000000', key_border: 0}
       - {click: '4', label: '4', width: 24}
       - {click: '5', label: '5', width: 24}
       - {click: '6', label: '6', width: 24}
       - {click: 'Keyboard_clear', label: '清空', width: 12}
-      - {click: 't9strip2', width: 16, key_text_size: 16}
+      - {click: 't9strip2', width: 16, key_text_size: 15, key_back_color: '#00000000', key_border: 0}
       - {click: '7', label: '7', width: 24}
       - {click: '8', label: '8', width: 24}
       - {click: '9', label: '9', width: 24}

@@ -24,6 +24,9 @@ object T9Strip {
     }
 
     /** 第 index 个竖条格显示的字母，未按过数字时为空 */
+    /** 数字键固定显示的小字母，如 6 -> MNO */
+    fun lettersOf(digit: Char): String = LETTERS[digit]?.uppercase() ?: ""
+
     fun label(index: Int): String {
         val letters = currentDigit?.let { LETTERS[it] } ?: return ""
         return letters.getOrNull(index)?.toString() ?: ""

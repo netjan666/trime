@@ -339,7 +339,27 @@ class KeyView(
             val adjustmentY = -(labelFontMetrics.ascent + labelFontMetrics.descent) / 2f
 
             canvas.drawText(label, centerX + sp(key.keyTextOffsetX), centerY + adjustmentY + sp(key.keyTextOffsetY), textPaint)
+
+            drawDigitLetters(canvas)
         }
+    }
+
+    /** 九键数字键下方的小字母（2 -> ABC），与百度九键一致 */
+    private fun drawDigitLetters(canvas: Canvas) {
+        val clickText = key.click?.text ?: return
+        if (clickText.length != 1) return
+        val digit = clickText[0]
+        if (digit !in '2'..'9') return
+        val letters = T9Strip.lettersOf(digit)
+        if (letters.isEmpty()) return
+        textPaint.apply {
+            color = key.getTextColor() and 0x00FFFFFF or (0x99 shl 24)
+            textSize = sp(9f)
+            typeface = theme.fonts.key
+            clearShadowLayer()
+        }
+        val centerX = (width - paddingLeft - paddingRight) / 2f + paddingLeft
+        canvas.drawText(letters, centerX, height - paddingBottom - sp(5f), textPaint)
     }
 
     private fun drawIcon(
