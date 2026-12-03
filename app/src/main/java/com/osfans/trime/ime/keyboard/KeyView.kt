@@ -344,17 +344,26 @@ class KeyView(
         }
     }
 
+    /** 从 key 的 click 文本或键码还原数字字符 */
+    private fun digitOfKey(): Char? {
+        val text = key.click?.text
+        if (text != null && text.length == 1 && text[0] in '0'..'9') return text[0]
+        val code = key.click?.code ?: return null
+        if (code in KeyEvent.KEYCODE_0..KeyEvent.KEYCODE_9) {
+            return ('0' + (code - KeyEvent.KEYCODE_0)).toChar()
+        }
+        return null
+    }
+
     /** 九键数字键下方的小字母（2 -> ABC），与百度九键一致 */
     private fun drawDigitLetters(canvas: Canvas) {
-        val clickText = key.click?.text ?: return
-        if (clickText.length != 1) return
-        val digit = clickText[0]
+        val digit = digitOfKey() ?: return
         if (digit !in '2'..'9') return
         val letters = T9Strip.lettersOf(digit)
         if (letters.isEmpty()) return
         textPaint.apply {
-            color = key.getTextColor() and 0x00FFFFFF or (0x99 shl 24)
-            textSize = sp(9f)
+            color = key.getTextColor() and 0x00FFFFFF or (0xAA shl 24)
+            textSize = sp(10f)
             typeface = theme.fonts.key
             clearShadowLayer()
         }
