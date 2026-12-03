@@ -1,0 +1,66 @@
+# Rime schema
+# encoding: utf-8
+#
+# 九键·百度：数字键映射字母（2=abc 3=def 4=ghi 5=jkl 6=mno 7=pqrs 8=tuv 9=wxyz）
+# 词典 = 袖珍简化字拼音（基础词）+ 搜狗细胞词库合集（题材词）
+#
+schema:
+  schema_id: baidu_t9
+  name: 九键·百度
+  version: "1.0"
+  author:
+    - lingling
+  description: |
+    数字九键拼音，词库为袖珍简化字拼音 + 15 个搜狗细胞词库合并。
+
+switches:
+  - name: ascii_mode
+    reset: 0
+    states: [ 中文, 西文 ]
+  - name: ascii_punct
+    states: [ 。，, ．， ]
+
+engine:
+  processors:
+    - ascii_composer
+    - recognizer
+    - key_binder
+    - speller
+    - punctuator
+    - selector
+    - navigator
+    - express_editor
+  segmentors:
+    - ascii_segmentor
+    - matcher
+    - abc_segmentor
+    - punct_segmentor
+    - fallback_segmentor
+  translators:
+    - punct_translator
+    - script_translator
+  filters:
+    - uniquifier
+
+speller:
+  alphabet: "23456789'"
+  initials: "23456789"
+  delimiter: "'"
+  max_code_length: 40
+  algebra:
+    - xlit/abcdefghijklmnopqrstuvwxyz/22233344455566677778889999/
+
+translator:
+  dictionary: baidu_t9
+  prism: baidu_t9
+  enable_encoder: false
+  encode_commit_history: false
+  max_phrase_length: 8
+  disable_user_dict_for_patterns:
+    - "^$"
+
+punctuator:
+  import_preset: default
+
+menu:
+  page_size: 9

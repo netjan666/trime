@@ -118,26 +118,27 @@ preset_keyboards:
     height: 48
     lock: true
     keys:
-      - {click: ' ', label: '', width: 1.6}
-      - {click: '1', label: '分词', width: 2.4}
-      - {click: '2', label: 'ABC', long_click: '2', width: 2.4}
-      - {click: '3', label: 'DEF', long_click: '3', width: 2.4}
+      - {click: t9strip0, label: '', width: 1.6}
+      - {click: "'", label: '分词', width: 2.4}
+      - {click: '2', label: '2', width: 2.4}
+      - {click: '3', label: '3', width: 2.4}
       - {click: 'BackSpace', width: 1.2}
-      - {click: ' ', label: '', width: 1.6}
-      - {click: '4', label: 'GHI', long_click: '4', width: 2.4}
-      - {click: '5', label: 'JKL', long_click: '5', width: 2.4}
-      - {click: '6', label: 'MNO', long_click: '6', width: 2.4}
+      - {click: t9strip1, label: '', width: 1.6}
+      - {click: '4', label: '4', width: 2.4}
+      - {click: '5', label: '5', width: 2.4}
+      - {click: '6', label: '6', width: 2.4}
       - {click: 'Keyboard_clear', label: '清空', width: 1.2}
-      - {click: ' ', label: '', width: 1.6}
-      - {click: '7', label: 'PQRS', long_click: '7', width: 2.4}
-      - {click: '8', label: 'TUV', long_click: '8', width: 2.4}
-      - {click: '9', label: 'WXYZ', long_click: '9', width: 2.4}
+      - {click: t9strip2, label: '', width: 1.6}
+      - {click: '7', label: '7', width: 2.4}
+      - {click: '8', label: '8', width: 2.4}
+      - {click: '9', label: '9', width: 2.4}
       - {click: 'Return', label: '换行', width: 1.2}
       - {click: 'Keyboard_symbols', label: '符号', width: 1.6}
       - {click: 'Keyboard_number', label: '123', width: 1.4}
       - {click: 'space', label: '', width: 3.4}
       - {click: 'Mode_switch', label: '中/英', width: 1.6}
       - {click: 'Return', label: '换行', width: 2.0}
+
   baidu_qwerty:
     name: 26键·百度
     author: lingling

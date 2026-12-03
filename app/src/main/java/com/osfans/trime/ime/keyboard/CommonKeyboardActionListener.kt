@@ -119,7 +119,17 @@ class CommonKeyboardActionListener(override val di: DI) : DIAware {
             }
 
             override fun onAction(action: KeyAction) {
-                val text = action.getText(KeyboardWindow.currentKeyboard)
+                val rawText = action.getText(KeyboardWindow.currentKeyboard)
+                if (T9Strip.isStripKey(rawText)) {
+                    val digit = T9Strip.digitForTap(T9Strip.indexOf(rawText))
+                    if (digit.isNotEmpty()) onText(digit)
+                    return
+                }
+                if (action.code in KeyEvent.KEYCODE_1..KeyEvent.KEYCODE_9) {
+                    T9Strip.onDigit(('0' + (action.code - KeyEvent.KEYCODE_0)).toChar())
+                    keyboardWindow.refreshKeyboardView()
+                }
+                val text = rawText
                 val shouldHandle = when {
                     action.commit.isNotEmpty() -> {
                         service.commitText(action.commit)

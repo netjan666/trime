@@ -135,6 +135,11 @@ class KeyboardWindow(di: DI) :
     private val activeKeyboard: Keyboard? get() = cachedKeyboards[currentKeyboardId]?.first
     private val currentKeyboardView: KeyboardView? get() = cachedKeyboards[currentKeyboardId]?.second
 
+    /** 九键竖条变化后重绘当前键盘 */
+    fun refreshKeyboardView() {
+        currentKeyboardView?.invalidate()
+    }
+
     private val keyboardActionListener = commonKeyboardActionListener.listener
 
     private var lastIsPortrait: Boolean? = null

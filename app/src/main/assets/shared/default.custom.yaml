@@ -1,0 +1,5 @@
+# 默认方案列表：九键·百度 置顶（可在「方案」里换回拼音）
+patch:
+  schema_list:
+    - schema: baidu_t9
+    - schema: pinyin_simp

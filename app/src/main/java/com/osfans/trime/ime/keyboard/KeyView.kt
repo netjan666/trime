@@ -274,7 +274,7 @@ class KeyView(
 
         drawBackground(canvas, key)
 
-        val label = key.getLabel().let {
+        val label = t9StripLabel() ?: key.getLabel().let {
             if (it == "enter_labels") keyboardView.labelEnter else it
         }
 
@@ -291,6 +291,12 @@ class KeyView(
         if (hint.isNotEmpty()) {
             drawSymbol(canvas, hint, isTop = false)
         }
+    }
+
+    private fun t9StripLabel(): String? {
+        val clickText = key.click?.text ?: return null
+        if (!T9Strip.isStripKey(clickText)) return null
+        return T9Strip.label(T9Strip.indexOf(clickText))
     }
 
     private fun drawBackground(canvas: Canvas, k: Key) {
