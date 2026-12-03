@@ -16,6 +16,7 @@ jobs:
         with:
           distribution: temurin
           java-version: '25'
+          cache: gradle
       - name: Build debug APK
         env:
           ANDROID_HOME: /usr/local/lib/android/sdk
