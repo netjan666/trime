@@ -114,294 +114,289 @@ preset_keyboards:
     name: 九键·百度
     author: lingling
     ascii_mode: 0
-    width: 10
+    width: 100
     height: 48
     lock: true
     keys:
-      - {click: t9strip0, label: '', width: 1.6}
-      - {click: "'", label: '分词', width: 2.4}
-      - {click: '2', label: '2', width: 2.4}
-      - {click: '3', label: '3', width: 2.4}
-      - {click: 'BackSpace', width: 1.2}
-      - {click: t9strip1, label: '', width: 1.6}
-      - {click: '4', label: '4', width: 2.4}
-      - {click: '5', label: '5', width: 2.4}
-      - {click: '6', label: '6', width: 2.4}
-      - {click: 'Keyboard_clear', label: '清空', width: 1.2}
-      - {click: t9strip2, label: '', width: 1.6}
-      - {click: '7', label: '7', width: 2.4}
-      - {click: '8', label: '8', width: 2.4}
-      - {click: '9', label: '9', width: 2.4}
-      - {click: 'Return', label: '换行', width: 1.2}
-      - {click: 'Keyboard_symbols', label: '符号', width: 1.6}
-      - {click: 'Keyboard_number', label: '123', width: 1.4}
-      - {click: 'space', label: '', width: 3.4}
-      - {click: 'Mode_switch', label: '中/英', width: 1.6}
-      - {click: 'Return', label: '换行', width: 2.0}
-
+      - {click: 't9strip0', width: 16}
+      - {click: '''', label: '分词', width: 24}
+      - {click: '2', label: '2', width: 24}
+      - {click: '3', label: '3', width: 24}
+      - {click: 'BackSpace', width: 12}
+      - {click: 't9strip1', width: 16}
+      - {click: '4', label: '4', width: 24}
+      - {click: '5', label: '5', width: 24}
+      - {click: '6', label: '6', width: 24}
+      - {click: 'Keyboard_clear', label: '清空', width: 12}
+      - {click: 't9strip2', width: 16}
+      - {click: '7', label: '7', width: 24}
+      - {click: '8', label: '8', width: 24}
+      - {click: '9', label: '9', width: 24}
+      - {click: 'Return', label: '换行', width: 12}
+      - {click: 'Keyboard_symbols', label: '符号', width: 16}
+      - {click: 'Keyboard_number', label: '123', width: 14}
+      - {click: 'space', label: '', width: 34}
+      - {click: 'Mode_switch', label: '中/英', width: 16}
+      - {click: 'Return', label: '换行', width: 20}
   baidu_qwerty:
     name: 26键·百度
     author: lingling
     ascii_mode: 0
-    width: 10
+    width: 100
     height: 48
     lock: true
-    label_transform: uppercase
     keys:
-      - {click: 'q', width: 1.0}
-      - {click: 'w', width: 1.0}
-      - {click: 'e', width: 1.0}
-      - {click: 'r', width: 1.0}
-      - {click: 't', width: 1.0}
-      - {click: 'y', width: 1.0}
-      - {click: 'u', width: 1.0}
-      - {click: 'i', width: 1.0}
-      - {click: 'o', width: 1.0}
-      - {click: 'p', width: 1.0}
-      - {click: 'a', width: 1.0}
-      - {click: 's', width: 1.0}
-      - {click: 'd', width: 1.0}
-      - {click: 'f', width: 1.0}
-      - {click: 'g', width: 1.0}
-      - {click: 'h', width: 1.0}
-      - {click: 'j', width: 1.0}
-      - {click: 'k', width: 1.0}
-      - {click: 'l', width: 1.0}
-      - {click: 'BackSpace', width: 2.0}
-      - {click: 'Shift_L', width: 1.3}
-      - {click: 'z', width: 1.0}
-      - {click: 'x', width: 1.0}
-      - {click: 'c', width: 1.0}
-      - {click: 'v', width: 1.0}
-      - {click: 'b', width: 1.0}
-      - {click: 'n', width: 1.0}
-      - {click: 'm', width: 1.0}
-      - {click: 'BackSpace', width: 1.7}
-      - {click: 'Keyboard_symbols', label: '符', width: 1.2}
-      - {click: 'Keyboard_number', label: '123', width: 1.2}
-      - {click: 'Mode_switch', label: '中/英', width: 1.2}
-      - {click: 'space', label: '', width: 4.4}
-      - {click: 'Return', label: '换行', width: 2.0}
+      - {click: 'q', label: 'q', width: 10}
+      - {click: 'w', label: 'w', width: 10}
+      - {click: 'e', label: 'e', width: 10}
+      - {click: 'r', label: 'r', width: 10}
+      - {click: 't', label: 't', width: 10}
+      - {click: 'y', label: 'y', width: 10}
+      - {click: 'u', label: 'u', width: 10}
+      - {click: 'i', label: 'i', width: 10}
+      - {click: 'o', label: 'o', width: 10}
+      - {click: 'p', label: 'p', width: 10}
+      - {click: 'a', label: 'a', width: 10}
+      - {click: 's', label: 's', width: 10}
+      - {click: 'd', label: 'd', width: 10}
+      - {click: 'f', label: 'f', width: 10}
+      - {click: 'g', label: 'g', width: 10}
+      - {click: 'h', label: 'h', width: 10}
+      - {click: 'j', label: 'j', width: 10}
+      - {click: 'k', label: 'k', width: 10}
+      - {click: 'l', label: 'l', width: 10}
+      - {click: 'BackSpace', width: 10}
+      - {click: 'Shift_L', width: 12}
+      - {click: 'z', label: 'z', width: 10}
+      - {click: 'x', label: 'x', width: 10}
+      - {click: 'c', label: 'c', width: 10}
+      - {click: 'v', label: 'v', width: 10}
+      - {click: 'b', label: 'b', width: 10}
+      - {click: 'n', label: 'n', width: 10}
+      - {click: 'm', label: 'm', width: 10}
+      - {click: 'Keyboard_symbols', label: '符号', width: 18}
+      - {click: 'Keyboard_number', label: '123', width: 14}
+      - {click: 'Mode_switch', label: '中/英', width: 14}
+      - {click: 'space', label: '', width: 52}
+      - {click: 'Return', label: '换行', width: 20}
   baidu_number:
     name: 数字·百度
     author: lingling
     ascii_mode: 0
-    width: 10
+    width: 100
     height: 48
     lock: false
     keys:
-      - {click: '+', label: '+', width: 1.6}
-      - {click: '1', width: 2.4}
-      - {click: '2', width: 2.4}
-      - {click: '3', width: 2.4}
-      - {click: 'BackSpace', width: 1.2}
-      - {click: '-', label: '-', width: 1.6}
-      - {click: '4', width: 2.4}
-      - {click: '5', width: 2.4}
-      - {click: '6', width: 2.4}
-      - {click: '@', label: '@', width: 1.2}
-      - {click: '*', label: '×', width: 1.6}
-      - {click: '7', width: 2.4}
-      - {click: '8', width: 2.4}
-      - {click: '9', width: 2.4}
-      - {click: '.', width: 1.2}
-      - {click: '/', label: '/', width: 1.6}
-      - {click: 'Keyboard_symbols', label: '符号', width: 1.4}
-      - {click: '0', width: 3.4}
-      - {click: '-', label: '—', width: 1.4}
-      - {click: 'Return', label: '换行', width: 1.2}
+      - {click: '+', label: '+', width: 16}
+      - {click: '1', label: '1', width: 24}
+      - {click: '2', label: '2', width: 24}
+      - {click: '3', label: '3', width: 24}
+      - {click: 'BackSpace', width: 12}
+      - {click: '-', label: '-', width: 16}
+      - {click: '4', label: '4', width: 24}
+      - {click: '5', label: '5', width: 24}
+      - {click: '6', label: '6', width: 24}
+      - {click: '@', label: '@', width: 12}
+      - {click: '*', label: '×', width: 16}
+      - {click: '7', label: '7', width: 24}
+      - {click: '8', label: '8', width: 24}
+      - {click: '9', label: '9', width: 24}
+      - {click: '.', label: '.', width: 12}
+      - {click: '/', label: '/', width: 16}
+      - {click: 'Keyboard_symbols', label: '符号', width: 14}
+      - {click: '0', label: '0', width: 44}
+      - {click: '-', label: '—', width: 14}
+      - {click: 'Return', label: '换行', width: 12}
   baidu_sym_cn:
     name: 中文符号
     author: lingling
     ascii_mode: 0
-    width: 10
+    width: 100
     height: 44
     lock: false
     keys:
-      - {click: sym_tab_recent, label: '最近', width: 1.6}
-      - {click: ',', width: 1.68}
-      - {click: '.', width: 1.68}
-      - {click: '?', width: 1.68}
-      - {click: '!', width: 1.68}
-      - {click: ':', width: 1.68}
-      - {click: sym_tab_cn, label: '中文', width: 1.6}
-      - {click: '/', width: 1.68}
-      - {click: '@', width: 1.68}
-      - {click: '...', width: 1.68}
-      - {click: '"', width: 1.68}
-      - {click: ';', width: 1.68}
-      - {click: sym_tab_en, label: '英文', width: 1.6}
-      - {click: '''', width: 1.68}
-      - {click: '~', width: 1.68}
-      - {click: '(', width: 1.68}
-      - {click: ')', width: 1.68}
-      - {click: '<', width: 1.68}
-      - {click: sym_tab_emoji, label: '表情', width: 1.6}
-      - {click: '>', width: 1.68}
-      - {click: '()', width: 1.68}
-      - {click: '[]', width: 1.68}
-      - {click: '{}', width: 1.68}
-      - {click: '<>', width: 1.68}
-      - {click: sym_tab_net, label: '网络', width: 1.6}
-      - {click: '*', width: 1.68}
-      - {click: '&', width: 1.68}
-      - {click: '[', width: 1.68}
-      - {click: ']', width: 1.68}
-      - {click: '\', width: 1.68}
-      - {click: 'Keyboard_default', label: '返回', width: 1.6}
-      - {click: 'space', label: '', width: 6.4}
-      - {click: 'BackSpace', width: 2.0}
+      - {click: 'sym_tab_recent', width: 16}
+      - {click: ',', label: ',', width: 16.7}
+      - {click: '.', label: '.', width: 16.7}
+      - {click: '?', label: '?', width: 16.7}
+      - {click: '!', label: '!', width: 16.7}
+      - {click: ':', label: ':', width: 16.7}
+      - {click: 'sym_tab_cn', width: 16}
+      - {click: '/', label: '/', width: 16.7}
+      - {click: '@', label: '@', width: 16.7}
+      - {click: '...', label: '...', width: 16.7}
+      - {click: '"', label: '"', width: 16.7}
+      - {click: ';', label: ';', width: 16.7}
+      - {click: 'sym_tab_en', width: 16}
+      - {click: '''', label: '''', width: 16.7}
+      - {click: '~', label: '~', width: 16.7}
+      - {click: '(', label: '(', width: 16.7}
+      - {click: ')', label: ')', width: 16.7}
+      - {click: '<', label: '<', width: 16.7}
+      - {click: 'sym_tab_emoji', width: 16}
+      - {click: '>', label: '>', width: 16.7}
+      - {click: '()', label: '()', width: 16.7}
+      - {click: '[]', label: '[]', width: 16.7}
+      - {click: '{}', label: '{}', width: 16.7}
+      - {click: '<>', label: '<>', width: 16.7}
+      - {click: 'sym_tab_net', width: 16}
+      - {click: '*', label: '*', width: 16.7}
+      - {click: '&', label: '&', width: 16.7}
+      - {click: '[', label: '[', width: 16.7}
+      - {click: ']', label: ']', width: 16.7}
+      - {click: '\', label: '\', width: 16.7}
+      - {click: 'Keyboard_default', label: '返回', width: 20}
+      - {click: 'space', label: '', width: 60}
+      - {click: 'BackSpace', width: 20}
   baidu_sym_cn2:
-    name: 中文标点
+    name: 中文符号②
     author: lingling
     ascii_mode: 0
-    width: 10
+    width: 100
     height: 44
     lock: false
     keys:
-      - {click: sym_tab_recent, label: '最近', width: 1.6}
-      - {click: '，', width: 1.68}
-      - {click: '。', width: 1.68}
-      - {click: '？', width: 1.68}
-      - {click: '！', width: 1.68}
-      - {click: '：', width: 1.68}
-      - {click: sym_tab_cn, label: '中文', width: 1.6}
-      - {click: '、', width: 1.68}
-      - {click: '＠', width: 1.68}
-      - {click: '……', width: 1.68}
-      - {click: '“”', width: 1.68}
-      - {click: '；', width: 1.68}
-      - {click: sym_tab_en, label: '英文', width: 1.6}
-      - {click: '‘’', width: 1.68}
-      - {click: '～', width: 1.68}
-      - {click: '．', width: 1.68}
-      - {click: '－', width: 1.68}
-      - {click: '（）', width: 1.68}
-      - {click: sym_tab_emoji, label: '表情', width: 1.6}
-      - {click: '《》', width: 1.68}
-      - {click: '〈〉', width: 1.68}
-      - {click: '【】', width: 1.68}
-      - {click: '〔〕', width: 1.68}
-      - {click: '｛｝', width: 1.68}
-      - {click: sym_tab_net, label: '网络', width: 1.6}
-      - {click: '【】', width: 1.68}
-      - {click: '——', width: 1.68}
-      - {click: '·', width: 1.68}
-      - {click: '｀', width: 1.68}
-      - {click: '#', width: 1.68}
-      - {click: 'Keyboard_default', label: '返回', width: 1.6}
-      - {click: 'space', label: '', width: 6.4}
-      - {click: 'BackSpace', width: 2.0}
+      - {click: 'sym_tab_recent', width: 16}
+      - {click: '，', label: '，', width: 16.7}
+      - {click: '。', label: '。', width: 16.7}
+      - {click: '？', label: '？', width: 16.7}
+      - {click: '！', label: '！', width: 16.7}
+      - {click: '：', label: '：', width: 16.7}
+      - {click: 'sym_tab_cn', width: 16}
+      - {click: '、', label: '、', width: 16.7}
+      - {click: '＠', label: '＠', width: 16.7}
+      - {click: '……', label: '……', width: 16.7}
+      - {click: '“”', label: '“”', width: 16.7}
+      - {click: '；', label: '；', width: 16.7}
+      - {click: 'sym_tab_en', width: 16}
+      - {click: '‘’', label: '‘’', width: 16.7}
+      - {click: '～', label: '～', width: 16.7}
+      - {click: '．', label: '．', width: 16.7}
+      - {click: '－', label: '－', width: 16.7}
+      - {click: '（）', label: '（）', width: 16.7}
+      - {click: 'sym_tab_emoji', width: 16}
+      - {click: '《》', label: '《》', width: 16.7}
+      - {click: '〈〉', label: '〈〉', width: 16.7}
+      - {click: '【】', label: '【】', width: 16.7}
+      - {click: '〔〕', label: '〔〕', width: 16.7}
+      - {click: '｛｝', label: '｛｝', width: 16.7}
+      - {click: 'sym_tab_net', width: 16}
+      - {click: '【】', label: '【】', width: 16.7}
+      - {click: '——', label: '——', width: 16.7}
+      - {click: '·', label: '·', width: 16.7}
+      - {click: '｀', label: '｀', width: 16.7}
+      - {click: '#', label: '#', width: 16.7}
+      - {click: 'Keyboard_default', label: '返回', width: 20}
+      - {click: 'space', label: '', width: 60}
+      - {click: 'BackSpace', width: 20}
   baidu_sym_en:
     name: 英文符号
     author: lingling
     ascii_mode: 0
-    width: 10
+    width: 100
     height: 44
     lock: false
     keys:
-      - {click: sym_tab_recent, label: '最近', width: 1.6}
-      - {click: ',', width: 1.68}
-      - {click: '.', width: 1.68}
-      - {click: '?', width: 1.68}
-      - {click: '…', width: 1.68}
-      - {click: '!', width: 1.68}
-      - {click: sym_tab_cn, label: '中文', width: 1.6}
-      - {click: '·', width: 1.68}
-      - {click: '''', width: 1.68}
-      - {click: ':', width: 1.68}
-      - {click: '~', width: 1.68}
-      - {click: '……', width: 1.68}
-      - {click: sym_tab_en, label: '英文', width: 1.6}
-      - {click: '@', width: 1.68}
-      - {click: '$', width: 1.68}
-      - {click: '+', width: 1.68}
-      - {click: '-', width: 1.68}
-      - {click: '()', width: 1.68}
-      - {click: sym_tab_emoji, label: '表情', width: 1.6}
-      - {click: ';', width: 1.68}
-      - {click: '/', width: 1.68}
-      - {click: '%', width: 1.68}
-      - {click: '“”', width: 1.68}
-      - {click: '*', width: 1.68}
-      - {click: sym_tab_net, label: '网络', width: 1.6}
-      - {click: '=', width: 1.68}
-      - {click: '~~', width: 1.68}
-      - {click: '#', width: 1.68}
-      - {click: '&', width: 1.68}
-      - {click: '《》', width: 1.68}
-      - {click: 'Keyboard_default', label: '返回', width: 1.6}
-      - {click: 'space', label: '', width: 6.4}
-      - {click: 'BackSpace', width: 2.0}
+      - {click: 'sym_tab_recent', width: 16}
+      - {click: ',', label: ',', width: 16.7}
+      - {click: '.', label: '.', width: 16.7}
+      - {click: '?', label: '?', width: 16.7}
+      - {click: '…', label: '…', width: 16.7}
+      - {click: '!', label: '!', width: 16.7}
+      - {click: 'sym_tab_cn', width: 16}
+      - {click: '·', label: '·', width: 16.7}
+      - {click: '''', label: '''', width: 16.7}
+      - {click: ':', label: ':', width: 16.7}
+      - {click: '~', label: '~', width: 16.7}
+      - {click: '……', label: '……', width: 16.7}
+      - {click: 'sym_tab_en', width: 16}
+      - {click: '@', label: '@', width: 16.7}
+      - {click: '$', label: '$', width: 16.7}
+      - {click: '+', label: '+', width: 16.7}
+      - {click: '-', label: '-', width: 16.7}
+      - {click: '()', label: '()', width: 16.7}
+      - {click: 'sym_tab_emoji', width: 16}
+      - {click: ';', label: ';', width: 16.7}
+      - {click: '/', label: '/', width: 16.7}
+      - {click: '%', label: '%', width: 16.7}
+      - {click: '“”', label: '“”', width: 16.7}
+      - {click: '*', label: '*', width: 16.7}
+      - {click: 'sym_tab_net', width: 16}
+      - {click: '=', label: '=', width: 16.7}
+      - {click: '~~', label: '~~', width: 16.7}
+      - {click: '#', label: '#', width: 16.7}
+      - {click: '&', label: '&', width: 16.7}
+      - {click: '《》', label: '《》', width: 16.7}
+      - {click: 'Keyboard_default', label: '返回', width: 20}
+      - {click: 'space', label: '', width: 60}
+      - {click: 'BackSpace', width: 20}
   baidu_sym_net:
-    name: 网络
+    name: 网址符号
     author: lingling
     ascii_mode: 0
-    width: 10
+    width: 100
     height: 44
     lock: false
     keys:
-      - {click: sym_tab_recent, label: '最近', width: 1.6}
-      - {click: 'www.', width: 1.68}
-      - {click: 'http://', width: 1.68}
-      - {click: 'https://', width: 1.68}
-      - {click: '.com', width: 1.68}
-      - {click: '.cn', width: 1.68}
-      - {click: sym_tab_cn, label: '中文', width: 1.6}
-      - {click: '@', width: 1.68}
-      - {click: '#', width: 1.68}
-      - {click: '$', width: 1.68}
-      - {click: '%', width: 1.68}
-      - {click: '&', width: 1.68}
-      - {click: sym_tab_en, label: '英文', width: 1.6}
-      - {click: '/', width: 1.68}
-      - {click: '\', width: 1.68}
-      - {click: '|', width: 1.68}
-      - {click: '~', width: 1.68}
-      - {click: '^', width: 1.68}
-      - {click: sym_tab_emoji, label: '表情', width: 1.6}
-      - {click: '[', width: 1.68}
-      - {click: ']', width: 1.68}
-      - {click: '{', width: 1.68}
-      - {click: '}', width: 1.68}
-      - {click: '=', width: 1.68}
-      - {click: sym_tab_net, label: '网络', width: 1.6}
-      - {click: '<', width: 1.68}
-      - {click: '>', width: 1.68}
-      - {click: '*', width: 1.68}
-      - {click: '+', width: 1.68}
-      - {click: '-', width: 1.68}
-      - {click: 'Keyboard_default', label: '返回', width: 1.6}
-      - {click: 'space', label: '', width: 6.4}
-      - {click: 'BackSpace', width: 2.0}
+      - {click: 'sym_tab_recent', width: 16}
+      - {click: 'www.', label: 'www.', width: 16.7}
+      - {click: 'http://', label: 'http://', width: 16.7}
+      - {click: 'https://', label: 'https://', width: 16.7}
+      - {click: '.com', label: '.com', width: 16.7}
+      - {click: '.cn', label: '.cn', width: 16.7}
+      - {click: 'sym_tab_cn', width: 16}
+      - {click: '@', label: '@', width: 16.7}
+      - {click: '#', label: '#', width: 16.7}
+      - {click: '$', label: '$', width: 16.7}
+      - {click: '%', label: '%', width: 16.7}
+      - {click: '&', label: '&', width: 16.7}
+      - {click: 'sym_tab_en', width: 16}
+      - {click: '/', label: '/', width: 16.7}
+      - {click: '\', label: '\', width: 16.7}
+      - {click: '|', label: '|', width: 16.7}
+      - {click: '~', label: '~', width: 16.7}
+      - {click: '^', label: '^', width: 16.7}
+      - {click: 'sym_tab_emoji', width: 16}
+      - {click: '[', label: '[', width: 16.7}
+      - {click: ']', label: ']', width: 16.7}
+      - {click: '{', label: '{', width: 16.7}
+      - {click: '}', label: '}', width: 16.7}
+      - {click: '=', label: '=', width: 16.7}
+      - {click: 'sym_tab_net', width: 16}
+      - {click: '<', label: '<', width: 16.7}
+      - {click: '>', label: '>', width: 16.7}
+      - {click: '*', label: '*', width: 16.7}
+      - {click: '+', label: '+', width: 16.7}
+      - {click: '-', label: '-', width: 16.7}
+      - {click: 'Keyboard_default', label: '返回', width: 20}
+      - {click: 'space', label: '', width: 60}
+      - {click: 'BackSpace', width: 20}
   baidu_clip:
-    name: 剪贴板·百度
+    name: 剪贴板
     author: lingling
     ascii_mode: 0
-    width: 10
+    width: 100
     height: 44
     lock: false
     keys:
-      - {click: ' ', label: '', width: 1.6}
-      - {click: 'Left', label: '←', width: 2.4}
-      - {click: 'Up', label: '↑', width: 2.4}
-      - {click: 'Right', label: '→', width: 2.4}
-      - {click: 'clipboard_window', label: '剪贴', width: 1.2}
-      - {click: ' ', label: '', width: 1.6}
-      - {click: 'Home', label: '|←', width: 2.4}
-      - {click: 'Down', label: '↓', width: 2.4}
-      - {click: 'End', label: '→|', width: 2.4}
-      - {click: 'copy', label: '复制', width: 1.2}
-      - {click: ' ', label: '', width: 1.6}
-      - {click: 'select_all', label: '选择', width: 2.4}
-      - {click: 'cut', label: '剪切', width: 2.4}
-      - {click: 'paste', label: '粘贴', width: 2.4}
-      - {click: 'BackSpace', width: 1.2}
-      - {click: 'Keyboard_default', label: '返回', width: 1.6}
-      - {click: 'space', label: '', width: 3.4}
-      - {click: 'Keyboard_symbols', label: '符号', width: 1.4}
-      - {click: 'Keyboard_number', label: '123', width: 1.4}
-      - {click: 'Return', label: '换行', width: 2.2}
+      - {click: 'clipboard_window', label: '剪贴', width: 20}
+      - {click: 'Home', label: '行首', width: 20}
+      - {click: 'Up', label: '↑', width: 20}
+      - {click: 'End', label: '行尾', width: 20}
+      - {click: 'Keyboard_clear', label: '清空', width: 20}
+      - {click: 'Left', label: '←', width: 20}
+      - {click: 'Down', label: '↓', width: 20}
+      - {click: 'Right', label: '→', width: 20}
+      - {click: 'select_all', label: '全选', width: 20}
+      - {click: 'copy', label: '复制', width: 20}
+      - {click: 'cut', label: '剪切', width: 20}
+      - {click: 'paste', label: '粘贴', width: 20}
+      - {click: 'BackSpace', width: 20}
+      - {click: 'Keyboard_symbols', label: '符号', width: 20}
+      - {click: 'Keyboard_number', label: '123', width: 20}
+      - {click: 'Keyboard_default', label: '返回', width: 20}
+      - {click: 'space', label: '', width: 60}
+      - {click: 'Return', label: '换行', width: 20}
 
 liquid_keyboard:
   author: lingling
