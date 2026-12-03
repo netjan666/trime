@@ -23,7 +23,7 @@ style:
   preview_height: 60
   preview_offset: -12
   preview_text_size: 40
-  reset_ascii_mode_on_focus_change: false
+  reset_ascii_mode_on_focus_change: true
   round_corner: 10
   shadow_radius: 0.0
   enter_label_mode: 0
@@ -117,18 +117,19 @@ preset_keyboards:
     width: 100
     height: 48
     lock: true
+    ascii_keyboard: baidu_qwerty
     keys:
-      - {click: 't9strip0', width: 16}
+      - {click: 't9strip0', width: 16, key_text_size: 16}
       - {click: '''', label: '分词', width: 24}
       - {click: '2', label: '2', width: 24}
       - {click: '3', label: '3', width: 24}
       - {click: 'BackSpace', width: 12}
-      - {click: 't9strip1', width: 16}
+      - {click: 't9strip1', width: 16, key_text_size: 16}
       - {click: '4', label: '4', width: 24}
       - {click: '5', label: '5', width: 24}
       - {click: '6', label: '6', width: 24}
       - {click: 'Keyboard_clear', label: '清空', width: 12}
-      - {click: 't9strip2', width: 16}
+      - {click: 't9strip2', width: 16, key_text_size: 16}
       - {click: '7', label: '7', width: 24}
       - {click: '8', label: '8', width: 24}
       - {click: '9', label: '9', width: 24}
@@ -145,6 +146,7 @@ preset_keyboards:
     width: 100
     height: 48
     lock: true
+    ascii_keyboard: baidu_qwerty
     keys:
       - {click: 'q', label: 'q', width: 10}
       - {click: 'w', label: 'w', width: 10}

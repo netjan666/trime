@@ -546,9 +546,15 @@ class KeyboardWindow(di: DI) :
                 }
             }
 
-            option == "ascii_mode" && !value.value -> {
-                // 回到中文时，释放 Shift 锁定
-                activeKeyboard?.resetShift()
+            option == "ascii_mode" -> {
+                if (value.value) {
+                    // 进入英文：切到该键盘的 ascii 布局（如 26 键）
+                    switchKeyboard(".ascii")
+                } else {
+                    // 回到中文：释放 Shift 锁定，并切回中文布局
+                    activeKeyboard?.resetShift()
+                    switchKeyboard(".default")
+                }
             }
         }
         currentKeyboardView?.invalidateAllKeys()

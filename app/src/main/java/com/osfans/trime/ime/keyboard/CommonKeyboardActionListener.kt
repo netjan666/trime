@@ -125,8 +125,15 @@ class CommonKeyboardActionListener(override val di: DI) : DIAware {
                     if (digit.isNotEmpty()) onText(digit)
                     return
                 }
-                if (action.code in KeyEvent.KEYCODE_1..KeyEvent.KEYCODE_9) {
-                    T9Strip.onDigit(('0' + (action.code - KeyEvent.KEYCODE_0)).toChar())
+                val digitChar =
+                    when {
+                        action.code in KeyEvent.KEYCODE_0..KeyEvent.KEYCODE_9 ->
+                            ('0' + (action.code - KeyEvent.KEYCODE_0)).toChar()
+                        rawText.length == 1 && rawText[0] in '0'..'9' -> rawText[0]
+                        else -> null
+                    }
+                if (digitChar != null && digitChar in '1'..'9') {
+                    T9Strip.onDigit(digitChar)
                     keyboardWindow.refreshKeyboardView()
                 }
                 val text = rawText
