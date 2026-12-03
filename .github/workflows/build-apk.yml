@@ -1,0 +1,34 @@
+name: build-apk
+on:
+  workflow_dispatch:
+  push:
+    tags: ['v*']
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '25'
+      - name: Build debug APK
+        env:
+          ANDROID_HOME: /usr/local/lib/android/sdk
+          ANDROID_SDK_ROOT: /usr/local/lib/android/sdk
+        run: |
+          set -x
+          ls $ANDROID_HOME/platforms $ANDROID_HOME/build-tools $ANDROID_HOME/cmake 2>/dev/null | head -40
+          export PATH=$ANDROID_HOME/platform-tools:$PATH
+          export PATH=$ANDROID_HOME/build-tools/$(ls $ANDROID_HOME/build-tools | tail -1):$PATH
+          echo "sdk.dir=$ANDROID_HOME" > local.properties
+          ./gradlew --no-daemon -Dorg.gradle.jvmargs=-Xmx4g assembleDebug -x lint --stacktrace
+      - uses: actions/upload-artifact@v4
+        with:
+          name: trime-debug-apk
+          path: app/build/outputs/apk/**/*.apk
+          if-no-files-found: error
